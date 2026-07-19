@@ -4,7 +4,7 @@
  * Menggunakan Arsitektur Kelas Singleton
  * 
  * @author Rusmawan Abdullah Sani
- * @link   https://github.com/infokoding/php-pdo-master-boilerplate
+ * @link   https://github.com/admininfokoding/php-pdo-master-boilerplate
  */
 class Database {
     // Properti penyimpan memori instansi koneksi tunggal
